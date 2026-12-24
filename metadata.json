@@ -1,0 +1,6 @@
+{
+  "name": "ScriptWeb",
+  "description": "Mobile web browser with a built-in Tampermonkey-compatible userscript manager, GM_* API bridge, code editor, and live JS console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
